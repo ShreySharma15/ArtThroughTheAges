@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1812" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0b0a08" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="bronzePatina" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a4228"/>
+      <stop offset="35%" stop-color="#8a673c"/>
+      <stop offset="70%" stop-color="#3d2c18"/>
+      <stop offset="100%" stop-color="#73542d"/>
+    </linearGradient>
+    <linearGradient id="goldHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8c6239" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="patinaFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.15 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="600" height="800" fill="url(#bgGlow)"/>
+  
+  <!-- Architectural Pedestal Ring -->
+  <ellipse cx="300" cy="740" rx="140" ry="25" fill="#14110e" stroke="#8a673c" stroke-width="2" stroke-opacity="0.4"/>
+  <ellipse cx="300" cy="735" rx="110" ry="18" fill="#1e1812" stroke="#d4af37" stroke-width="1" stroke-opacity="0.3"/>
+
+  <!-- Dancing Girl Silhouette & Anatomy -->
+  <!-- Left Leg (Straight, supporting weight) -->
+  <path d="M280 470 C280 530 282 620 285 730 C288 735 298 735 300 730 C302 620 305 530 305 470 Z" fill="url(#bronzePatina)"/>
+  
+  <!-- Right Leg (Slightly bent forward) -->
+  <path d="M315 470 C322 520 330 580 325 725 C323 732 312 732 310 725 C313 580 310 520 305 470 Z" fill="url(#bronzePatina)"/>
+
+  <!-- Torso & Hips with subtle S-curve (Tribhanga) -->
+  <path d="M275 320 C270 360 270 410 270 460 C270 475 330 475 330 460 C330 410 320 360 315 320 Z" fill="url(#bronzePatina)"/>
+  
+  <!-- Chest, Collarbones, Slender Shoulders -->
+  <path d="M255 240 C270 230 320 230 335 240 C345 260 330 320 315 320 C300 320 280 320 275 320 C260 320 248 260 255 240 Z" fill="url(#bronzePatina)"/>
+  
+  <!-- Collarbones line -->
+  <path d="M265 245 Q295 255 325 245" stroke="#d4af37" stroke-width="2" stroke-opacity="0.4" fill="none"/>
+  
+  <!-- Three-pendant Shell Necklace -->
+  <path d="M272 250 Q295 270 318 250" stroke="#d4af37" stroke-width="3" fill="none"/>
+  <circle cx="287" cy="265" r="4" fill="#d4af37"/>
+  <circle cx="295" cy="268" r="5" fill="#f4efe6"/>
+  <circle cx="303" cy="265" r="4" fill="#d4af37"/>
+
+  <!-- Neck & Graceful Head Tilt -->
+  <path d="M285 190 L285 240 L305 240 L305 190 Z" fill="url(#bronzePatina)"/>
+  
+  <!-- Head with Proud Chin & Defiant Uplook -->
+  <path d="M280 140 C280 115 320 115 320 140 C320 170 315 195 295 195 C280 195 280 170 280 140 Z" fill="url(#bronzePatina)"/>
+  
+  <!-- Heavy Braided Chignon (Hair bun resting behind right shoulder) -->
+  <ellipse cx="325" cy="155" rx="22" ry="28" fill="#422f1d" stroke="#66492c" stroke-width="2"/>
+  <path d="M318 135 C335 140 345 160 335 178 C325 185 315 175 318 135 Z" fill="#2d1f13"/>
+
+  <!-- Left Arm Covered in 25 Stacked Bangles (Resting on left thigh) -->
+  <path d="M255 240 C235 290 225 350 255 420 L270 420 C245 350 250 290 270 240 Z" fill="url(#bronzePatina)"/>
+  <!-- Bangles bands -->
+  <g stroke="#d4af37" stroke-width="2" stroke-opacity="0.75">
+    <line x1="250" y1="265" x2="264" y2="265"/>
+    <line x1="246" y1="275" x2="260" y2="275"/>
+    <line x1="242" y1="285" x2="256" y2="285"/>
+    <line x1="239" y1="295" x2="253" y2="295"/>
+    <line x1="236" y1="305" x2="250" y2="305"/>
+    <line x1="234" y1="315" x2="248" y2="315"/>
+    <line x1="232" y1="325" x2="246" y2="325"/>
+    <line x1="231" y1="335" x2="245" y2="335"/>
+    <line x1="232" y1="345" x2="246" y2="345"/>
+    <line x1="234" y1="355" x2="248" y2="355"/>
+    <line x1="238" y1="365" x2="252" y2="365"/>
+    <line x1="242" y1="375" x2="256" y2="375"/>
+    <line x1="247" y1="385" x2="261" y2="385"/>
+    <line x1="252" y1="395" x2="266" y2="395"/>
+    <line x1="257" y1="405" x2="271" y2="405"/>
+  </g>
+
+  <!-- Right Arm with Hand Planted Firmly on Hip -->
+  <path d="M335 240 C370 280 390 330 355 375 L330 380 C360 340 345 295 320 250 Z" fill="url(#bronzePatina)"/>
+  <!-- Two Bangles and Amulet on Right Arm -->
+  <line x1="340" y1="270" x2="355" y2="280" stroke="#d4af37" stroke-width="3"/>
+  <line x1="344" y1="278" x2="359" y2="288" stroke="#d4af37" stroke-width="3"/>
+
+  <!-- Museum Frame Lines -->
+  <rect x="25" y="25" width="550" height="750" fill="none" stroke="#d4af37" stroke-width="1" stroke-opacity="0.25"/>
+  <rect x="35" y="35" width="530" height="730" fill="none" stroke="#8a673c" stroke-width="0.5" stroke-opacity="0.2"/>
+  
+  <!-- Accession Stamp Text -->
+  <text x="50" y="65" fill="#d4af37" font-family="'Cinzel', serif" font-size="12" letter-spacing="3" opacity="0.6">MOHENJO-DARO • 2300 BCE</text>
+  <text x="50" y="745" fill="#c8bfaf" font-family="'Inter', sans-serif" font-size="10" letter-spacing="2" opacity="0.5">NATIONAL MUSEUM NEW DELHI • NM-DEL-1926</text>
+</svg>

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" width="100%" height="100%">
+  <defs>
+    <radialGradient id="natarajaGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#38220f" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#1c1107" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#080604" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="bronzeCast" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d77f"/>
+      <stop offset="30%" stop-color="#c49339"/>
+      <stop offset="70%" stop-color="#734f19"/>
+      <stop offset="100%" stop-color="#996a23"/>
+    </linearGradient>
+    <radialGradient id="fireGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb703"/>
+      <stop offset="60%" stop-color="#fb8500"/>
+      <stop offset="100%" stop-color="#b83e00"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="700" height="900" fill="url(#natarajaGlow)"/>
+
+  <!-- Prabhamandala (Outer Ring of 32 Leaping Flames) -->
+  <!-- Outer Rim Structure -->
+  <circle cx="350" cy="430" r="280" fill="none" stroke="url(#bronzeCast)" stroke-width="12"/>
+  <circle cx="350" cy="430" r="268" fill="none" stroke="#543711" stroke-width="3"/>
+  <circle cx="350" cy="430" r="292" fill="none" stroke="#543711" stroke-width="3"/>
+
+  <!-- 32 Triple Flames along the ring -->
+  <g fill="url(#fireGlow)" filter="url(#glow)">
+    <!-- Top Apex Flame -->
+    <path d="M350 145 C345 130 350 115 350 110 C350 115 355 130 350 145 Z"/>
+    <path d="M344 147 C335 138 340 125 336 122 C340 128 345 140 348 147 Z"/>
+    <path d="M356 147 C365 138 360 125 364 122 C360 128 355 140 352 147 Z"/>
+
+    <!-- Repeating Flames at key angles (approximate rotational points) -->
+    <!-- 45 Deg -->
+    <path d="M535 225 Q560 210 565 195 Q550 215 535 225 Z"/>
+    <!-- 90 Deg (Right) -->
+    <path d="M630 430 Q655 425 665 430 Q645 440 630 430 Z"/>
+    <!-- 135 Deg -->
+    <path d="M535 635 Q560 650 565 665 Q550 645 535 635 Z"/>
+    <!-- 225 Deg -->
+    <path d="M165 635 Q140 650 135 665 Q150 645 165 635 Z"/>
+    <!-- 270 Deg (Left) -->
+    <path d="M70 430 Q45 425 35 430 Q55 440 70 430 Z"/>
+    <!-- 315 Deg -->
+    <path d="M165 225 Q140 210 135 195 Q150 215 165 225 Z"/>
+  </g>
+
+  <!-- Double Lotus Pedestal (Padmapitha) -->
+  <ellipse cx="350" cy="740" rx="150" ry="25" fill="url(#bronzeCast)" stroke="#452a0a" stroke-width="2"/>
+  <rect x="230" y="750" width="240" height="35" rx="5" fill="#2d1c08" stroke="url(#bronzeCast)" stroke-width="2"/>
+  <!-- Lotus Petals on Base -->
+  <g fill="none" stroke="#f5d77f" stroke-width="1.5" opacity="0.6">
+    <path d="M250 740 Q270 725 290 740"/>
+    <path d="M290 740 Q310 725 330 740"/>
+    <path d="M330 740 Q350 725 370 740"/>
+    <path d="M370 740 Q390 725 410 740"/>
+    <path d="M410 740 Q430 725 450 740"/>
+  </g>
+
+  <!-- Apasmara Purusha (Dwarf of Ignorance lying prone on pedestal) -->
+  <g fill="url(#bronzeCast)" stroke="#3b2308" stroke-width="1.5">
+    <!-- Body of Apasmara facing right, looking up -->
+    <ellipse cx="350" cy="710" rx="45" ry="18"/>
+    <!-- Head with surprised expression -->
+    <circle cx="395" cy="705" r="14"/>
+    <!-- Cobra held in Apasmara's hand -->
+    <path d="M405 705 Q415 695 412 685" stroke="#f5d77f" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Shiva's Right Leg (Planted firmly on Apasmara's back) -->
+  <path d="M350 510 C345 560 348 640 350 690 L368 690 C365 640 365 560 362 510 Z" fill="url(#bronzeCast)"/>
+
+  <!-- Shiva's Left Leg (Raised across in Kunjita Pada) -->
+  <path d="M340 510 C310 530 260 540 230 490 L220 505 C255 565 315 550 350 525 Z" fill="url(#bronzeCast)"/>
+  <!-- Raised Foot (Sanctuary / Moksha) -->
+  <ellipse cx="225" cy="495" rx="14" ry="8" transform="rotate(-30, 225, 495)" fill="url(#bronzeCast)"/>
+
+  <!-- Torso & Inward Spiritual Stillness -->
+  <path d="M325 360 C320 400 325 460 335 515 L365 515 C375 460 375 400 370 360 Z" fill="url(#bronzeCast)"/>
+
+  <!-- Flying Jatas (Whirlwind Dreadlocks flying out horizontally) -->
+  <g stroke="url(#bronzeCast)" stroke-width="3" fill="none">
+    <!-- Right flying locks -->
+    <path d="M365 310 Q460 300 520 330"/>
+    <path d="M365 318 Q450 315 505 345"/>
+    <path d="M365 326 Q440 330 490 360"/>
+    <!-- Left flying locks -->
+    <path d="M335 310 Q240 300 180 330"/>
+    <path d="M335 318 Q250 315 195 345"/>
+    <path d="M335 326 Q260 330 210 360"/>
+    <!-- Crescent Moon in locks -->
+    <path d="M470 305 A10 10 0 0 1 475 320 A8 8 0 0 0 470 305 Z" fill="#fff" stroke="none"/>
+  </g>
+
+  <!-- Crown (Jata-Makuta) with Datura Flower & Jewels -->
+  <path d="M338 275 L362 275 L357 220 L343 220 Z" fill="url(#bronzeCast)"/>
+  <circle cx="350" cy="215" r="7" fill="#ffd700"/>
+
+  <!-- Serene Head (Tranquil Smile despite furious dance) -->
+  <ellipse cx="350" cy="305" rx="30" ry="36" fill="url(#bronzeCast)" stroke="#452a0a" stroke-width="1.5"/>
+  <!-- Third Eye on Forehead -->
+  <ellipse cx="350" cy="295" rx="2" ry="4" fill="#ffd700"/>
+  <!-- Tragic/Serene Smile -->
+  <path d="M342 325 Q350 330 358 325" stroke="#3d2406" stroke-width="2" fill="none"/>
+
+  <!-- Four Arms of the Cosmic Dancer -->
+  <!-- 1. Upper Right Arm (Holding the Damaru / Drum of Creation) -->
+  <path d="M365 365 C430 340 480 300 515 285 L525 295 C485 320 440 360 370 380 Z" fill="url(#bronzeCast)"/>
+  <!-- Damaru (Hourglass Drum) -->
+  <g transform="translate(525, 280) rotate(-15)">
+    <polygon points="-8,-12 8,-12 0,0 8,12 -8,12 0,0" fill="#ffb703" stroke="#543711" stroke-width="1.5"/>
+  </g>
+
+  <!-- 2. Upper Left Arm (Holding the Agni / Fire of Transformation) -->
+  <path d="M335 365 C270 340 220 300 185 285 L175 295 C215 320 260 360 330 380 Z" fill="url(#bronzeCast)"/>
+  <!-- Agni (Bowl/Tongue of Flame in Palm) -->
+  <g transform="translate(170, 275)">
+    <path d="M0 10 Q5 -5 0 -15 Q-5 -5 0 10 Z" fill="url(#fireGlow)" filter="url(#glow)"/>
+  </g>
+
+  <!-- 3. Lower Right Arm (Abhaya Mudra with Coiled Serpent) -->
+  <path d="M365 390 C400 420 425 430 435 430 L435 410 C415 410 395 395 365 375 Z" fill="url(#bronzeCast)"/>
+  <!-- Hand in Abhaya Mudra ('Do Not Fear') -->
+  <ellipse cx="440" cy="415" rx="10" ry="14" fill="url(#bronzeCast)" stroke="#452a0a" stroke-width="1"/>
+  <!-- Coiled Cobra on Forearm -->
+  <path d="M410 415 Q415 405 425 412" stroke="#452a0a" stroke-width="3" fill="none"/>
+
+  <!-- 4. Lower Left Arm (Gajahasta Mudra / Elephant Trunk pointing to Raised Foot) -->
+  <path d="M335 390 C300 430 250 455 240 455 L240 440 C260 435 295 410 330 375 Z" fill="url(#bronzeCast)"/>
+  <!-- Hand sweeping gracefully downward toward left foot -->
+  <ellipse cx="235" cy="455" rx="8" ry="12" transform="rotate(45, 235, 455)" fill="url(#bronzeCast)"/>
+
+  <!-- Museum Frame & Title Plaque -->
+  <rect x="25" y="25" width="650" height="850" fill="none" stroke="#d4af37" stroke-width="1" stroke-opacity="0.3"/>
+  <rect x="35" y="35" width="630" height="830" fill="none" stroke="#8a673c" stroke-width="0.5" stroke-opacity="0.2"/>
+  
+  <text x="50" y="65" fill="#d4af37" font-family="'Cinzel', serif" font-size="13" letter-spacing="4" opacity="0.8">CHOLA BRONZE NATARAJA • c. 11TH CENTURY CE</text>
+  <text x="50" y="845" fill="#c8bfaf" font-family="'Inter', sans-serif" font-size="10" letter-spacing="2" opacity="0.6">ANANDA TANDAVA • GOVERNMENT MUSEUM CHENNAI • GNM-1934</text>
+</svg>

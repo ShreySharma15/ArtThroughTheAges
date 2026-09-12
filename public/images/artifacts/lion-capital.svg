@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#241e17" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0c0a08" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="sandstoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8c37d"/>
+      <stop offset="40%" stop-color="#c99c54"/>
+      <stop offset="70%" stop-color="#9a7138"/>
+      <stop offset="100%" stop-color="#bf9147"/>
+    </linearGradient>
+    <linearGradient id="goldPolish" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#805d21"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bgGlow)"/>
+
+  <!-- Inverted Lotus Base (Bell Base) -->
+  <path d="M190 730 Q300 680 410 730 L430 750 Q300 710 170 750 Z" fill="url(#sandstoneGrad)"/>
+  <!-- Lotus Petals -->
+  <g fill="none" stroke="#684a22" stroke-width="2">
+    <path d="M210 735 Q240 695 255 735"/>
+    <path d="M255 735 Q285 690 300 735"/>
+    <path d="M300 735 Q315 690 345 735"/>
+    <path d="M345 735 Q360 695 390 735"/>
+  </g>
+
+  <!-- Circular Abacus Drum -->
+  <rect x="180" y="590" width="240" height="90" rx="10" fill="url(#sandstoneGrad)" stroke="#684a22" stroke-width="2"/>
+  
+  <!-- Central Ashoka Chakra on Abacus (24 Spokes) -->
+  <g transform="translate(300, 635)">
+    <circle r="36" fill="#1e1812" stroke="#d4af37" stroke-width="3"/>
+    <circle r="8" fill="#d4af37"/>
+    <!-- 24 Spokes generated at 15 deg intervals -->
+    <g stroke="#d4af37" stroke-width="1.8">
+      <line x1="0" y1="-36" x2="0" y2="36"/>
+      <line x1="-36" y1="0" x2="36" y2="0"/>
+      <line x1="-25.5" y1="-25.5" x2="25.5" y2="25.5"/>
+      <line x1="-25.5" y1="25.5" x2="25.5" y2="-25.5"/>
+      <line x1="-34.8" y1="-9.3" x2="34.8" y2="9.3"/>
+      <line x1="-34.8" y1="9.3" x2="34.8" y2="-9.3"/>
+      <line x1="-9.3" y1="-34.8" x2="9.3" y2="34.8"/>
+      <line x1="9.3" y1="-34.8" x2="-9.3" y2="34.8"/>
+      <line x1="-31.2" y1="-18" x2="31.2" y2="18"/>
+      <line x1="-31.2" y1="18" x2="31.2" y2="-18"/>
+      <line x1="-18" y1="-31.2" x2="18" y2="31.2"/>
+      <line x1="18" y1="-31.2" x2="-18" y2="31.2"/>
+    </g>
+  </g>
+
+  <!-- Left Guardian Animal (Galloping Horse silhouette) -->
+  <path d="M205 640 Q215 625 230 635 Q240 645 225 650 Z" fill="#684a22"/>
+  <!-- Right Guardian Animal (Striding Bull silhouette) -->
+  <path d="M370 635 Q385 625 395 640 Q385 650 370 645 Z" fill="#684a22"/>
+
+  <!-- Four Back-to-Back Asiatic Lions -->
+  <!-- Left Side Lion -->
+  <g fill="url(#sandstoneGrad)" stroke="#52391b" stroke-width="1.5">
+    <path d="M190 420 C180 340 200 240 250 200 C270 240 270 340 260 420 Z"/>
+    <!-- Left Lion Head -->
+    <circle cx="215" cy="220" r="38"/>
+    <!-- Left Lion Open Roaring Jaws -->
+    <path d="M185 225 Q170 235 185 245 Z" fill="#2d1c0c"/>
+    <path d="M175 220 Q160 225 178 235" stroke="#d4af37" stroke-width="2"/>
+  </g>
+
+  <!-- Right Side Lion -->
+  <g fill="url(#sandstoneGrad)" stroke="#52391b" stroke-width="1.5">
+    <path d="M410 420 C420 340 400 240 350 200 C330 240 330 340 340 420 Z"/>
+    <!-- Right Lion Head -->
+    <circle cx="385" cy="220" r="38"/>
+    <!-- Right Lion Open Roaring Jaws -->
+    <path d="M415 225 Q430 235 415 245 Z" fill="#2d1c0c"/>
+    <path d="M425 220 Q440 225 422 235" stroke="#d4af37" stroke-width="2"/>
+  </g>
+
+  <!-- Center Front Lion (Dominant) -->
+  <g fill="url(#sandstoneGrad)">
+    <!-- Powerful Chest & Shoulders -->
+    <path d="M230 420 C230 330 250 260 300 250 C350 260 370 330 370 420 L360 590 L240 590 Z" stroke="#52391b" stroke-width="2"/>
+    
+    <!-- Sculpted Flame-like Mane Locks (Rhythmic Rows) -->
+    <g fill="#9a7138" stroke="#52391b" stroke-width="1">
+      <path d="M260 300 Q280 280 300 300 Q320 280 340 300 L330 330 Q300 310 270 330 Z"/>
+      <path d="M250 340 Q280 320 300 340 Q320 320 350 340 L340 370 Q300 350 260 370 Z"/>
+      <path d="M245 380 Q280 360 300 380 Q320 360 355 380 L345 410 Q300 390 255 410 Z"/>
+      <path d="M240 420 Q280 400 300 420 Q320 400 360 420 L350 450 Q300 430 250 450 Z"/>
+    </g>
+
+    <!-- Front Lion Head -->
+    <ellipse cx="300" cy="185" rx="55" ry="60" stroke="#52391b" stroke-width="2"/>
+    <!-- Ears -->
+    <path d="M255 140 Q265 110 280 135 Z" stroke="#52391b" stroke-width="2"/>
+    <path d="M345 140 Q335 110 320 135 Z" stroke="#52391b" stroke-width="2"/>
+    
+    <!-- Whiskers & Muzzle -->
+    <ellipse cx="282" cy="190" rx="18" ry="14" fill="#c99c54"/>
+    <ellipse cx="318" cy="190" rx="18" ry="14" fill="#c99c54"/>
+    <!-- Nose -->
+    <path d="M290 170 L310 170 L300 185 Z" fill="#382511"/>
+    
+    <!-- Roaring Open Mouth with Visible Teeth -->
+    <path d="M275 205 Q300 240 325 205 Z" fill="#1e1208"/>
+    <!-- Fangs -->
+    <path d="M280 205 L285 215 L290 205 Z" fill="#fff7e0"/>
+    <path d="M310 205 L315 215 L320 205 Z" fill="#fff7e0"/>
+    <!-- Tongues of Truth -->
+    <path d="M292 225 Q300 215 308 225 Z" fill="#a83232"/>
+
+    <!-- Eyes (Almond shaped, penetrating gaze) -->
+    <ellipse cx="275" cy="160" rx="9" ry="6" fill="#fff" stroke="#382511" stroke-width="1.5"/>
+    <circle cx="275" cy="160" r="4" fill="#111"/>
+    <ellipse cx="325" cy="160" rx="9" ry="6" fill="#fff" stroke="#382511" stroke-width="1.5"/>
+    <circle cx="325" cy="160" r="4" fill="#111"/>
+  </g>
+
+  <!-- Museum Frame Lines & Label -->
+  <rect x="25" y="25" width="550" height="750" fill="none" stroke="#d4af37" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="50" y="65" fill="#d4af37" font-family="'Cinzel', serif" font-size="12" letter-spacing="3" opacity="0.6">SARNATH • 250 BCE</text>
+  <text x="50" y="745" fill="#c8bfaf" font-family="'Inter', sans-serif" font-size="10" letter-spacing="2" opacity="0.5">STATE EMBLEM OF INDIA • SARNATH MUSEUM</text>
+</svg>

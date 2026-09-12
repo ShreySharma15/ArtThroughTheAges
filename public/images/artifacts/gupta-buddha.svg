@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#282218" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0b0a08" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="sandstoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#edd5a4"/>
+      <stop offset="50%" stop-color="#cfad6e"/>
+      <stop offset="100%" stop-color="#9e7b41"/>
+    </linearGradient>
+    <radialGradient id="haloGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd56b" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#cfad6e" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bgGlow)"/>
+
+  <!-- Prabhamandala (Elaborate Intricately Carved Halo) -->
+  <circle cx="300" cy="240" r="180" fill="url(#haloGlow)"/>
+  <circle cx="300" cy="240" r="160" fill="none" stroke="#cfad6e" stroke-width="3" stroke-opacity="0.8"/>
+  <circle cx="300" cy="240" r="140" fill="none" stroke="#ffd56b" stroke-width="1.5" stroke-dasharray="4,6" stroke-opacity="0.6"/>
+  <circle cx="300" cy="240" r="120" fill="none" stroke="#9e7b41" stroke-width="2" stroke-opacity="0.5"/>
+  
+  <!-- Flying Celestial Attendants (Gandharvas) on Upper Halo -->
+  <g fill="#cfad6e" opacity="0.75">
+    <!-- Left Gandharva offering garland -->
+    <path d="M150 140 C170 125 190 140 185 160 C170 170 145 160 150 140 Z"/>
+    <path d="M185 160 Q210 170 230 185" stroke="#ffd56b" stroke-width="2" fill="none"/>
+    <!-- Right Gandharva offering garland -->
+    <path d="M450 140 C430 125 410 140 415 160 C430 170 455 160 450 140 Z"/>
+    <path d="M415 160 Q390 170 370 185" stroke="#ffd56b" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Throne Pedestal (Simhasana) with Disciples and Deer -->
+  <rect x="140" y="680" width="320" height="80" rx="6" fill="#1b1712" stroke="#cfad6e" stroke-width="2"/>
+  <!-- Central Wheel on Pedestal -->
+  <circle cx="300" cy="720" r="18" fill="none" stroke="#ffd56b" stroke-width="2"/>
+  <!-- Two Flanking Deer -->
+  <path d="M240 730 Q250 710 260 725 Q250 735 240 730 Z" fill="#cfad6e"/>
+  <path d="M360 730 Q350 710 340 725 Q350 735 360 730 Z" fill="#cfad6e"/>
+
+  <!-- Buddha Seated Body (Padmasana) -->
+  <!-- Crossed Legs & Folded Feet -->
+  <ellipse cx="300" cy="650" rx="170" ry="45" fill="url(#sandstoneGrad)" stroke="#7a5d2d" stroke-width="1.5"/>
+  
+  <!-- Torso & Clinging Translucent Robe -->
+  <path d="M230 400 C220 480 210 560 210 630 L390 630 C390 560 380 480 370 400 Z" fill="url(#sandstoneGrad)"/>
+  <!-- Diaphanous Neckline of Sanghati Robe -->
+  <path d="M245 350 Q300 395 355 350" stroke="#ffd56b" stroke-width="2.5" stroke-opacity="0.8" fill="none"/>
+
+  <!-- Arms in Dharmachakra Mudra (Turning the Wheel of Law) -->
+  <!-- Right Arm -->
+  <path d="M230 380 C210 440 240 490 285 490 L285 465 C255 465 235 430 250 380 Z" fill="url(#sandstoneGrad)"/>
+  <!-- Left Arm -->
+  <path d="M370 380 C390 440 360 490 315 490 L315 465 C345 465 365 430 350 380 Z" fill="url(#sandstoneGrad)"/>
+  
+  <!-- Mudra Hands touching before chest -->
+  <ellipse cx="292" cy="478" rx="16" ry="20" fill="url(#sandstoneGrad)" stroke="#7a5d2d" stroke-width="1.5"/>
+  <ellipse cx="308" cy="482" rx="16" ry="18" fill="url(#sandstoneGrad)" stroke="#7a5d2d" stroke-width="1.5"/>
+  <circle cx="300" cy="480" r="5" fill="#ffd56b" opacity="0.8"/>
+
+  <!-- Shoulders & Upper Chest -->
+  <path d="M215 350 C235 320 270 310 300 310 C330 310 365 320 385 350 C370 390 340 405 300 405 C260 405 230 390 215 350 Z" fill="url(#sandstoneGrad)"/>
+
+  <!-- Neck with Three Auspicious Lines (Trivali) -->
+  <rect x="280" y="270" width="40" height="42" fill="url(#sandstoneGrad)"/>
+  <line x1="285" y1="280" x2="315" y2="280" stroke="#8c6c34" stroke-width="1.5"/>
+  <line x1="283" y1="290" x2="317" y2="290" stroke="#8c6c34" stroke-width="1.5"/>
+  <line x1="285" y1="300" x2="315" y2="300" stroke="#8c6c34" stroke-width="1.5"/>
+
+  <!-- Serene Head & Ovoid Face -->
+  <ellipse cx="300" cy="225" rx="55" ry="62" fill="url(#sandstoneGrad)" stroke="#7a5d2d" stroke-width="1.5"/>
+  
+  <!-- Elongated Earlobes (Iconic Mark of Renunciation) -->
+  <path d="M242 205 C236 240 238 275 245 285 C249 285 249 265 248 220 Z" fill="url(#sandstoneGrad)"/>
+  <path d="M358 205 C364 240 362 275 355 285 C351 285 351 265 352 220 Z" fill="url(#sandstoneGrad)"/>
+
+  <!-- Contemplative Features (Nasagradrishti) -->
+  <!-- Half-closed Lotus Eyes -->
+  <path d="M265 215 Q280 210 292 222 Q280 220 265 215 Z" fill="#2d2214"/>
+  <path d="M335 215 Q320 210 308 222 Q320 220 335 215 Z" fill="#2d2214"/>
+  <!-- Gently arched eyebrows -->
+  <path d="M262 208 Q280 200 294 212" stroke="#8c6c34" stroke-width="2" fill="none"/>
+  <path d="M338 208 Q320 200 306 212" stroke="#8c6c34" stroke-width="2" fill="none"/>
+  <!-- Urna (Auspicious dot on forehead) -->
+  <circle cx="300" cy="198" r="2.5" fill="#ffd56b"/>
+  <!-- Serene Compassionate Mouth -->
+  <path d="M285 252 Q300 260 315 252 Q300 256 285 252 Z" fill="#784725"/>
+
+  <!-- Hair with Canonical Small Rightward Curls & Ushnisha (Cranial Protuberance) -->
+  <path d="M245 190 C245 130 355 130 355 190 C340 180 320 175 300 175 C280 175 260 180 245 190 Z" fill="#4d3a20"/>
+  <!-- Ushnisha -->
+  <ellipse cx="300" cy="138" rx="28" ry="20" fill="#4d3a20"/>
+
+  <!-- Museum Frame & Accession Marker -->
+  <rect x="25" y="25" width="550" height="750" fill="none" stroke="#d4af37" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="50" y="65" fill="#d4af37" font-family="'Cinzel', serif" font-size="12" letter-spacing="3" opacity="0.6">GUPTA CLASSICAL ERA • 475 CE</text>
+  <text x="50" y="745" fill="#c8bfaf" font-family="'Inter', sans-serif" font-size="10" letter-spacing="2" opacity="0.5">SARNATH ARCHAEOLOGICAL MUSEUM • SAR-B-1904</text>
+</svg>

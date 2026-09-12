@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <radialGradient id="forestGlow" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#2d3a29" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#141c12" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#080c07" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="sariGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8dc"/>
+      <stop offset="60%" stop-color="#f5e6b8"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <linearGradient id="redAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a8201a"/>
+      <stop offset="100%" stop-color="#6f120e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#forestGlow)"/>
+
+  <!-- Romantic Forest Landscape Background (Tapovana) -->
+  <!-- Distant Foliage & Sunlight filtering through trees -->
+  <circle cx="280" cy="200" r="140" fill="#4a5d3f" opacity="0.3"/>
+  <path d="M50 150 Q180 80 320 180 T550 120 L550 450 L50 450 Z" fill="#1b2618" opacity="0.4"/>
+  <!-- Foreground Flowering Shrubs -->
+  <ellipse cx="120" cy="650" rx="90" ry="60" fill="#162214"/>
+  <ellipse cx="500" cy="670" rx="100" ry="70" fill="#162214"/>
+
+  <!-- Companions (Anasuya and Priyamvada in Background on Right) -->
+  <g opacity="0.65">
+    <!-- Companion 1 -->
+    <ellipse cx="430" cy="360" rx="20" ry="24" fill="#d9ad7c"/>
+    <path d="M410 380 C410 440 450 440 450 380 Z" fill="#606c38"/>
+    <!-- Companion 2 with knowing smile -->
+    <ellipse cx="475" cy="380" rx="18" ry="22" fill="#d9ad7c"/>
+    <path d="M455 400 C455 460 495 460 495 400 Z" fill="#bc6c25"/>
+  </g>
+
+  <!-- Shakuntala (Central Heroine) -->
+  <!-- Graceful S-Curved Torso & Looking Back Over Her Right Shoulder -->
+  <!-- Kerala Kasavu Sari Pleats & Pallu -->
+  <path d="M220 380 C210 460 210 560 215 670 L345 670 C350 560 340 460 310 380 Z" fill="url(#sariGold)"/>
+  
+  <!-- Zari Border on Kasavu Sari (Gold Embroidery) -->
+  <g stroke="#d4af37" stroke-width="3" fill="none">
+    <path d="M225 450 Q280 470 335 450"/>
+    <path d="M220 520 Q280 540 340 520"/>
+    <path d="M216 600 Q280 620 344 600"/>
+    <line x1="215" y1="665" x2="345" y2="665" stroke-width="5"/>
+  </g>
+
+  <!-- Red Blouse (Choli) -->
+  <path d="M235 300 C245 285 295 285 305 300 L295 380 L235 380 Z" fill="url(#redAccent)"/>
+
+  <!-- Arms -->
+  <!-- Left Arm Reaching Down to Touch Her Lifted Foot (Removing Thorn) -->
+  <path d="M235 315 C195 365 190 465 210 540 L225 535 C208 465 215 375 250 320 Z" fill="#e8c29b"/>
+  <!-- Delicate Fingers near ankle -->
+  <ellipse cx="212" cy="542" rx="6" ry="10" fill="#e8c29b"/>
+
+  <!-- Right Arm Bent Gracefully Resting on Left Shoulder -->
+  <path d="M305 315 C335 350 325 390 310 410 L295 400 C308 385 315 355 295 325 Z" fill="#e8c29b"/>
+
+  <!-- Legs & The Lifted Foot with Thorn -->
+  <!-- Right Weight-bearing Leg -->
+  <path d="M280 670 L285 730 L310 730 L305 670 Z" fill="#e8c29b"/>
+  <ellipse cx="298" cy="732" rx="14" ry="6" fill="#e8c29b"/>
+  <!-- Left Foot Lifted Backward (The Thorn Pretense) -->
+  <path d="M245 660 C235 620 220 560 215 540 L230 535 C235 555 250 615 260 660 Z" fill="#e8c29b"/>
+  <ellipse cx="218" cy="545" rx="10" ry="6" transform="rotate(-40, 218, 545)" fill="#e8c29b"/>
+
+  <!-- Beautiful Long Black Hair Tresses Adorned with Jasmine Flowers -->
+  <path d="M275 240 C270 200 320 200 325 240 C340 310 325 380 320 440 C312 440 315 320 295 270 Z" fill="#1c1917"/>
+  <!-- Jasmine Blossoms in Hair -->
+  <circle cx="310" cy="255" r="3.5" fill="#fff"/>
+  <circle cx="315" cy="270" r="3.5" fill="#fff"/>
+  <circle cx="318" cy="285" r="3.5" fill="#fff"/>
+
+  <!-- Head Turned Backward (Three-Quarter Profile with Longing Gaze) -->
+  <ellipse cx="285" cy="235" rx="30" ry="34" fill="#e8c29b"/>
+  <!-- Expressive Almond Eyes Stealing a Glance at Dushyanta -->
+  <ellipse cx="295" cy="235" rx="6" ry="4" fill="#fff"/>
+  <circle cx="296" cy="235" r="3" fill="#1a120c"/>
+  <path d="M290 228 Q296 224 304 228" stroke="#3d2616" stroke-width="1.5" fill="none"/>
+  <!-- Gentle Lips -->
+  <path d="M295 255 Q302 258 308 255" stroke="#a8201a" stroke-width="2" fill="none"/>
+
+  <!-- Museum Frame & Title Plaque -->
+  <rect x="25" y="25" width="550" height="750" fill="none" stroke="#d4af37" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="50" y="65" fill="#d4af37" font-family="'Cinzel', serif" font-size="12" letter-spacing="3" opacity="0.6">RAJA RAVI VARMA • 1870 CE</text>
+  <text x="50" y="745" fill="#c8bfaf" font-family="'Inter', sans-serif" font-size="10" letter-spacing="2" opacity="0.5">NATIONAL GALLERY OF MODERN ART • NGMA-DEL-RRV</text>
+</svg>

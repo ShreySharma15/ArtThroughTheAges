@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="100%" height="100%">
+  <defs>
+    <radialGradient id="sunMoonHalo" cx="50%" cy="32%" r="35%">
+      <stop offset="0%" stop-color="#fff4cc" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#f5cb42" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#c48a1a" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0a1a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wasliBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#143b2a"/>
+      <stop offset="50%" stop-color="#0d281c"/>
+      <stop offset="100%" stop-color="#06160f"/>
+    </linearGradient>
+    <linearGradient id="goldBrocade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3d069"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a67c1e"/>
+    </linearGradient>
+    <radialGradient id="globeGrad" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#5fa8d3"/>
+      <stop offset="60%" stop-color="#2a6f97"/>
+      <stop offset="100%" stop-color="#012a4a"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ornate Mughal Miniature Margin (Hashiya) with Gold Arabesques -->
+  <rect width="600" height="800" fill="url(#wasliBorder)"/>
+  <rect x="40" y="40" width="520" height="720" fill="#fcf6ec" stroke="#d4af37" stroke-width="3"/>
+  <rect x="52" y="52" width="496" height="696" fill="#0d261b" stroke="#a67c1e" stroke-width="1"/>
+
+  <!-- Celestial Solar-Lunar Halo (Nur-e-Ilahi) -->
+  <circle cx="300" cy="240" r="160" fill="url(#sunMoonHalo)"/>
+  <circle cx="300" cy="240" r="130" fill="#f5cb42" stroke="#fff" stroke-width="2" opacity="0.85"/>
+  <!-- Silver Crescent Moon embracing Sun -->
+  <path d="M240 180 A120 120 0 0 0 340 330 A105 105 0 0 1 240 180 Z" fill="#e0e1dd" opacity="0.8"/>
+
+  <!-- Winged Putti Cherubs Floating in Golden Clouds -->
+  <g fill="#ffd166" opacity="0.6">
+    <ellipse cx="200" cy="140" rx="15" ry="10"/>
+    <path d="M190 135 Q170 120 180 145 Z"/>
+    <ellipse cx="400" cy="140" rx="15" ry="10"/>
+    <path d="M410 135 Q430 120 420 145 Z"/>
+  </g>
+
+  <!-- Terrestrial Cartographic Globe at the Base -->
+  <circle cx="300" cy="620" r="135" fill="url(#globeGrad)" stroke="#d4af37" stroke-width="2"/>
+  <!-- Stylized Continents & Latitudinal Lines on Globe -->
+  <g fill="#d8f3dc" stroke="#2d6a4f" stroke-width="0.5" opacity="0.7">
+    <!-- Indian Subcontinent & Asia -->
+    <path d="M260 560 Q300 550 330 575 Q320 620 290 640 Q270 610 260 560 Z"/>
+    <!-- Middle East & Africa -->
+    <path d="M210 570 Q245 580 235 630 Q200 640 210 570 Z"/>
+  </g>
+  <!-- Latitudinal grid rings -->
+  <ellipse cx="300" cy="620" rx="135" ry="40" fill="none" stroke="#d4af37" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
+
+  <!-- The Lion and the Lamb Resting Together (Sulh-i-Kul) -->
+  <!-- Golden Mughal Lion (Sleeping Peacefully) -->
+  <ellipse cx="260" cy="710" rx="55" ry="25" fill="#c99c54" stroke="#805626" stroke-width="1.5"/>
+  <circle cx="215" cy="695" r="20" fill="#9a7138"/>
+  <!-- Persian Lamb (Docile White Sheep Resting Beside Lion) -->
+  <ellipse cx="340" cy="720" rx="42" ry="20" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+  <circle cx="370" cy="710" r="14" fill="#e9ecef"/>
+
+  <!-- Emperor Jahangir (Dominant, Broad-Shouldered, Wearing Jeweled Brocade) -->
+  <g id="jahangir">
+    <!-- Robe (Jama in Rich Gold & Emerald) -->
+    <path d="M220 340 C240 330 280 335 300 350 L290 560 L200 560 Z" fill="url(#goldBrocade)" stroke="#805626" stroke-width="1"/>
+    <!-- Head in Profile with Crown & Royal Plume (Sarpech) -->
+    <ellipse cx="260" cy="250" rx="28" ry="32" fill="#edd5a4" stroke="#805626" stroke-width="1"/>
+    <!-- Turban (Dastar) with Pearls -->
+    <path d="M235 240 C235 215 285 210 285 235 Z" fill="#9e2a2b"/>
+    <ellipse cx="270" cy="218" rx="8" ry="12" fill="#ffd700"/>
+    <!-- Neat Imperial Beard & Aquiline Nose -->
+    <path d="M265 250 L275 252 L268 260 Z" fill="#edd5a4"/>
+    <path d="M255 260 Q268 280 275 268 Z" fill="#2b2d42"/>
+    <!-- Arm Embracing Shah Abbas -->
+    <path d="M280 350 C310 350 330 365 340 380 L325 395 C310 380 290 375 280 370 Z" fill="url(#goldBrocade)"/>
+  </g>
+
+  <!-- Shah Abbas of Safavid Persia (Slender, Deferential, Wearing Persian Caftan) -->
+  <g id="shah-abbas">
+    <!-- Robe (Deep Indigo / Crimson Silk) -->
+    <path d="M300 350 C320 340 350 345 365 360 L380 560 L310 560 Z" fill="#1d3557" stroke="#457b9d" stroke-width="1"/>
+    <!-- Head in Profile Facing Left Toward Jahangir -->
+    <ellipse cx="330" cy="265" rx="24" ry="28" fill="#edd5a4" stroke="#805626" stroke-width="1"/>
+    <!-- Persian Safavid Turban with Slender Feather -->
+    <path d="M312 255 C312 235 350 232 350 255 Z" fill="#f1faee"/>
+    <line x1="330" y1="235" x2="330" y2="200" stroke="#f1faee" stroke-width="2"/>
+    <!-- Drooping Mustache characteristic of Shah Abbas -->
+    <path d="M320 275 Q325 285 330 275" stroke="#111" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Museum Caption Header & Footer -->
+  <text x="65" y="80" fill="#d4af37" font-family="'Cinzel', serif" font-size="12" letter-spacing="3">MUGHAL IMPERIAL ATELIER • c. 1618 CE</text>
+  <text x="65" y="730" fill="#a8dadc" font-family="'Inter', sans-serif" font-size="9" letter-spacing="2">ABU'L HASAN (NADIR AL-ZAMAN) • FREER GALLERY OF ART</text>
+</svg>
